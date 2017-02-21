@@ -23,7 +23,7 @@
 
 ##客户端
 * 压力测试工具(rust)
-* 对于的请求工具 和传输协议对应(rust)
+* 对应的请求工具 和传输协议对应(rust)
 * IOS 端(oc swift)
 * Android端(java)
 * Windows(c++)
