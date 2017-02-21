@@ -1,4 +1,4 @@
-#分布式RUST游戏服务端 TODO list
+#分布式,可扩容游戏服务端 TODO list
 
 ## 传输协议支持
 * tcp
